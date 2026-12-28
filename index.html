@@ -137,29 +137,22 @@
         <nav class="nav" aria-label="Primary">
           <a href="#services">Marketing &amp; Services</a>
           <a href="#work">Work</a>
+          <a href="#audit">Free Audit</a>
           <a href="https://hoberg.com.ng/research/2026-ai-visibility-report/">Research</a>
           <a href="https://hoberg.com.ng/blog">Blog</a>
         </nav>
         <div class="header-actions">
-          <a
-            class="btn btn-sm btn-accent wa-desktop"
-            href="https://wa.me/2348104289365?text=Hi%20Hoberg%20Digital%20Agency%2C%20I%27d%20like%20a%20free%20marketing%20and%20visibility%20audit."
-            >Free Audit</a
-          >
+          <a class="btn btn-sm btn-accent wa-desktop" href="#audit">Free Audit</a>
           <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">Menu</button>
         </div>
       </div>
       <nav class="mobile-nav" aria-label="Mobile">
         <a href="#services">Marketing &amp; Services</a>
         <a href="#work">Our Work (Maji)</a>
+        <a href="#audit">Free Audit</a>
         <a href="https://hoberg.com.ng/research/2026-ai-visibility-report/">Research</a>
         <a href="https://hoberg.com.ng/blog">Blog</a>
-        <a
-          class="btn btn-accent"
-          href="https://wa.me/2348104289365?text=Hi%20Hoberg%20Digital%20Agency%2C%20I%27d%20like%20a%20free%20marketing%20and%20visibility%20audit."
-          style="margin-top: 0.75rem"
-          >Get Free Audit</a
-        >
+        <a class="btn btn-accent" href="#audit" style="margin-top: 0.75rem">Get Free Audit</a>
       </nav>
     </header>
 
@@ -181,15 +174,11 @@
             Paid ads, SEO, content, and high-converting websites for Nigerian businesses.
           </p>
           <div class="hero-actions sr sr-rise">
-            <a
-              class="btn btn-accent"
-              href="https://wa.me/2348104289365?text=Hi%20Hoberg%20Digital%20Agency%2C%20I%27d%20like%20to%20start%20a%20marketing%20campaign."
-              >Start a Campaign</a
-            >
-            <a class="btn btn-ghost" href="#services">Explore Services</a>
+            <a class="btn btn-accent" href="#audit">Get Free 48-Hr Audit</a>
+            <a class="btn btn-ghost" href="#services">Marketing &amp; Services</a>
             <a class="btn btn-paper" href="#work">See Maji</a>
           </div>
-          <p class="partners sr sr-rise">Google Partner · Meta Partner · Paystack Verified</p>
+          <p class="partners sr sr-rise">Google Partner · Meta Partner · Paystack Verified · Milestone Billing</p>
         </div>
       </section>
 
@@ -227,21 +216,81 @@
             </a>
           </div>
 
-          <div class="audit-strip sr sr-rise">
-            <div>
-              <span class="label">Free Marketing &amp; Visibility Audit</span>
-              <h3>See where you're losing customers online.</h3>
-              <p>
-                We audit your ads, website, Google ranking, and AI search presence — and tell you what to fix first.
-              </p>
+          <div class="pain-grid sr sr-rise">
+            <div class="pain-card">
+              <span class="pain-q">Running ads without sales?</span>
+              <p>We rebuild your offer, targeting, and landing flow around real enquiries.</p>
             </div>
-            <div class="audit-cta">
-              <a
-                class="btn btn-accent"
-                href="https://wa.me/2348104289365?text=Hi%20Hoberg%20Digital%20Agency%2C%20please%20run%20my%20free%20marketing%20and%20visibility%20audit."
-                >Get Free Audit →</a
-              >
-              <a class="btn btn-outline" href="/services/digital-visibility/">Audit Checklist</a>
+            <div class="pain-card">
+              <span class="pain-q">Invisible on Google &amp; AI?</span>
+              <p>We fix technical SEO, Maps, and structured data so buyers find you first.</p>
+            </div>
+            <div class="pain-card">
+              <span class="pain-q">Site losing mobile visitors?</span>
+              <p>We build fast pages with WhatsApp and Paystack checkout built in.</p>
+            </div>
+          </div>
+
+          <div class="audit-panel sr sr-rise" id="audit">
+            <div class="audit-panel-head">
+              <div>
+                <span class="label">Free 48-Hour Marketing &amp; Visibility Audit</span>
+                <h3>Get a clear growth plan before you spend ₦1.</h3>
+                <p>Fill 4 quick fields—get an instant checklist and send your brief directly to our Lagos desk.</p>
+              </div>
+              <div class="process-mini">
+                <span><strong>01</strong> 48-hr audit</span>
+                <span><strong>02</strong> Milestone scope</span>
+                <span><strong>03</strong> Weekly tracking</span>
+              </div>
+            </div>
+
+            <form class="audit-form" id="auditForm">
+              <div class="audit-fields">
+                <label class="field">
+                  <span>Primary Goal</span>
+                  <select id="auditGoal" required>
+                    <option value="Paid Ads & Lead Generation">Paid Ads &amp; Lead Generation</option>
+                    <option value="SEO & AI Search Visibility">SEO &amp; AI Search Visibility</option>
+                    <option value="Website or Online Store">Website or Online Store</option>
+                    <option value="Full Marketing Retainer">Full Marketing Retainer</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Business Name</span>
+                  <input type="text" id="auditBiz" placeholder="e.g. Bella Lagos Skincare" required />
+                </label>
+                <label class="field">
+                  <span>Website or Instagram</span>
+                  <input type="text" id="auditUrl" placeholder="e.g. @bellalagos or site.com" required />
+                </label>
+                <label class="field">
+                  <span>Monthly Budget</span>
+                  <select id="auditBudget">
+                    <option value="Free Audit First">Free Audit First</option>
+                    <option value="₦150k – ₦350k">₦150k – ₦350k</option>
+                    <option value="₦350k – ₦750k">₦350k – ₦750k</option>
+                    <option value="₦750k+">₦750k+</option>
+                  </select>
+                </label>
+              </div>
+              <div class="audit-submit-row">
+                <button type="submit" class="btn btn-accent">Generate Growth Plan &amp; Send →</button>
+                <span class="audit-note">Direct founder response · No spam</span>
+              </div>
+            </form>
+
+            <div class="audit-result" id="auditResult" hidden>
+              <div class="audit-result-top">
+                <strong id="auditResultTitle">Recommended Growth Plan</strong>
+                <span class="badge-shipped" id="auditResultTier">48-Hr Turnaround</span>
+              </div>
+              <ul class="audit-checks" id="auditResultChecks"></ul>
+              <div class="hero-actions" style="margin-top: 1.25rem">
+                <a class="btn btn-accent" id="auditWaBtn" href="https://wa.me/2348104289365" target="_blank" rel="noopener">Send Brief on WhatsApp →</a>
+                <a class="btn btn-outline" id="auditMailBtn" href="mailto:hello@hoberg.com.ng">Email Brief</a>
+                <button type="button" class="btn btn-outline" id="auditCopyBtn">Copy Brief</button>
+              </div>
             </div>
           </div>
         </div>

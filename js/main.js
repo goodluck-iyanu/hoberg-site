@@ -65,23 +65,110 @@
 
   if (reduce) {
     document.querySelectorAll(".sr").forEach((el) => el.classList.add("is-in"));
-    return;
+  } else {
+    document.querySelectorAll(".sr").forEach((el) => {
+      const io = new IntersectionObserver(
+        ([entry]) => {
+          if (entry?.isIntersecting) {
+            el.classList.remove("is-in");
+            requestAnimationFrame(() => {
+              requestAnimationFrame(() => el.classList.add("is-in"));
+            });
+          } else {
+            el.classList.remove("is-in");
+          }
+        },
+        { threshold: 0.16, rootMargin: "0px 0px -10% 0px" },
+      );
+      io.observe(el);
+    });
   }
 
-  document.querySelectorAll(".sr").forEach((el) => {
-    const io = new IntersectionObserver(
-      ([entry]) => {
-        if (entry?.isIntersecting) {
-          el.classList.remove("is-in");
-          requestAnimationFrame(() => {
-            requestAnimationFrame(() => el.classList.add("is-in"));
-          });
-        } else {
-          el.classList.remove("is-in");
-        }
+  /* Interactive Free Marketing & Visibility Audit Brief */
+  const auditForm = document.getElementById("auditForm");
+  if (auditForm) {
+    const goalPlans = {
+      "Paid Ads & Lead Generation": {
+        tier: "Recommended: Growth Retainer (From ₦150k/mo)",
+        checks: [
+          "Audit current Meta/Google ad targeting, creative hooks, and cost-per-lead leaks.",
+          "Connect click-to-WhatsApp and landing page tracking so every naira spent is measurable.",
+          "Launch 2–3 high-intent campaign angles within 7 days of kickoff."
+        ]
       },
-      { threshold: 0.16, rootMargin: "0px 0px -10% 0px" },
-    );
-    io.observe(el);
-  });
+      "SEO & AI Search Visibility": {
+        tier: "Recommended: Free Visibility Audit + SEO Setup",
+        checks: [
+          "Fix title tags, canonical URLs, sitemaps, and Schema.org JSON-LD for Google & AI search.",
+          "Optimize Google Business Profile and local Lagos/Nigeria intent keywords.",
+          "Publish authoritative proof pages so ChatGPT, Perplexity & Google cite your brand."
+        ]
+      },
+      "Website or Online Store": {
+        tier: "Recommended: Digital Presence (From ₦150k)",
+        checks: [
+          "Speed and mobile UX review tailored for Nigerian 4G networks.",
+          "Clear value proposition above the fold with WhatsApp & Paystack conversion paths.",
+          "Built-in SEO foundation and analytics tracking from day one."
+        ]
+      },
+      "Full Marketing Retainer": {
+        tier: "Recommended: Full Growth Partner (Custom Scope)",
+        checks: [
+          "Full-funnel audit across website conversion, search visibility, content, and paid ads.",
+          "Weekly KPI reporting tied directly to enquiries, store orders, and pipeline.",
+          "Dedicated creative, copy, and technical execution under one Lagos team."
+        ]
+      }
+    };
+
+    const resultBox = document.getElementById("auditResult");
+    const resultTitle = document.getElementById("auditResultTitle");
+    const resultTier = document.getElementById("auditResultTier");
+    const resultChecks = document.getElementById("auditResultChecks");
+    const waBtn = document.getElementById("auditWaBtn");
+    const mailBtn = document.getElementById("auditMailBtn");
+    const copyBtn = document.getElementById("auditCopyBtn");
+    let latestSummary = "";
+
+    auditForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const goal = document.getElementById("auditGoal").value;
+      const biz = document.getElementById("auditBiz").value.trim();
+      const url = document.getElementById("auditUrl").value.trim();
+      const budget = document.getElementById("auditBudget").value;
+      const plan = goalPlans[goal] || goalPlans["Full Marketing Retainer"];
+
+      resultTitle.textContent = `48-Hr Growth Plan for ${biz}`;
+      resultTier.textContent = plan.tier;
+      resultChecks.innerHTML = plan.checks.map((item) => `<li>${item}</li>`).join("");
+
+      latestSummary = [
+        "Hi Hoberg Digital Agency, I'd like my free 48-hour Marketing & Visibility Audit:",
+        `• Business: ${biz}`,
+        `• Website / IG: ${url}`,
+        `• Primary Goal: ${goal}`,
+        `• Budget: ${budget}`
+      ].join("\n");
+
+      waBtn.href = `https://wa.me/2348104289365?text=${encodeURIComponent(latestSummary)}`;
+      mailBtn.href = `mailto:hello@hoberg.com.ng?subject=${encodeURIComponent(
+        `Free Growth Audit Request — ${biz}`
+      )}&body=${encodeURIComponent(latestSummary)}`;
+
+      resultBox.hidden = false;
+      resultBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    copyBtn?.addEventListener("click", () => {
+      if (!latestSummary || !navigator.clipboard) return;
+      navigator.clipboard.writeText(latestSummary).then(() => {
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => {
+          copyBtn.textContent = orig;
+        }, 2000);
+      });
+    });
+  }
 })();

@@ -1402,9 +1402,10 @@ ${JSON.stringify(newsroomJsonLd, null, 2)}
     const corePages = [
       { loc: `${siteUrl}/`, lastmod: latestMod, changefreq: 'weekly', priority: '1.0' },
       { loc: `${siteUrl}/blog`, lastmod: latestMod, changefreq: 'daily', priority: '0.95' },
-      { loc: `${siteUrl}/services/digital-presence/`, lastmod: latestMod, changefreq: 'monthly', priority: '0.85' },
-      { loc: `${siteUrl}/services/digital-visibility/`, lastmod: latestMod, changefreq: 'monthly', priority: '0.85' },
+      { loc: `${siteUrl}/services/`, lastmod: latestMod, changefreq: 'monthly', priority: '0.9' },
       { loc: `${siteUrl}/services/digital-growth/`, lastmod: latestMod, changefreq: 'monthly', priority: '0.85' },
+      { loc: `${siteUrl}/services/digital-visibility/`, lastmod: latestMod, changefreq: 'monthly', priority: '0.85' },
+      { loc: `${siteUrl}/services/digital-presence/`, lastmod: latestMod, changefreq: 'monthly', priority: '0.85' },
       { loc: `${siteUrl}/services/digital-systems/`, lastmod: latestMod, changefreq: 'monthly', priority: '0.85' },
       { loc: `${siteUrl}/tools/`, lastmod: latestMod, changefreq: 'weekly', priority: '0.8' },
       { loc: `${siteUrl}/tools/tikdrop/`, lastmod: latestMod, changefreq: 'monthly', priority: '0.75' },
