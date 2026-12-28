@@ -1,5 +1,5 @@
 # Hoberg Digital Agency
 
-Hoberg Digital Agency helps Nigerian businesses build their digital presence, become easier to discover, and grow through websites, search, content, advertising, software, and automation.
+Hoberg Digital Agency is a Lagos, Nigeria digital services and marketing company helping businesses build websites, improve Google and AI search visibility, run growth campaigns, and ship custom software.
 
-The live agency homepage is available at [hoberg.com.ng/agency/](https://hoberg.com.ng/agency/).
+The official homepage is at [hoberg.com.ng](https://hoberg.com.ng/).

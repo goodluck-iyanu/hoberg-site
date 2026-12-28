@@ -300,9 +300,9 @@ p {
 }
 .hero h1 {
   margin-top: 1rem;
-  max-width: 48rem;
-  font-size: clamp(2.75rem, 8vw, 4.5rem);
-  line-height: 1.05;
+  max-width: 52rem;
+  font-size: clamp(2.15rem, 5.4vw, 3.85rem);
+  line-height: 1.08;
   letter-spacing: -0.03em;
   color: var(--paper);
 }
@@ -447,26 +447,171 @@ p {
   }
 }
 .pillar {
+  display: flex;
+  flex-direction: column;
   height: 100%;
   padding: 1.25rem;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--paper);
+  transition: border-color var(--quick) var(--ease);
+}
+.pillar:hover {
+  border-color: var(--accent);
+}
+.pillar:hover .arrow {
+  color: var(--accent);
+  transform: translate(2px, -2px);
 }
 .pillar strong {
   display: block;
-  font-size: 0.875rem;
+  margin-top: 1.25rem;
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-weight: 600;
 }
 .pillar p {
   margin: 0.5rem 0 0;
   font-size: 0.875rem;
+  line-height: 1.6;
   color: var(--muted);
 }
 .pillar .price {
-  margin-top: 1rem;
+  margin-top: auto;
+  padding-top: 1.1rem;
   font-size: 0.875rem;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--ink);
+}
+
+/* Audit Strip */
+.audit-strip {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+@media (min-width: 768px) {
+  .audit-strip {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.75rem 2rem;
+  }
+}
+.audit-strip h3 {
+  margin-top: 0.35rem;
+  font-size: 1.35rem;
+}
+.audit-strip p {
+  margin: 0.4rem 0 0;
+  max-width: 38rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.audit-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+/* Shipped Work Showcase (Maji) */
+.showcase {
+  margin-top: 2.25rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  display: grid;
+  gap: 2rem;
+}
+@media (min-width: 768px) {
+  .showcase {
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    padding: 2.25rem;
+  }
+}
+.showcase-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+.badge-shipped,
+.badge-wip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.badge-shipped {
+  background: rgb(200 16 46 / 0.1);
+  color: var(--accent);
+}
+.badge-tag {
+  font-size: 0.75rem;
+  color: var(--subtle);
+  font-weight: 500;
+}
+.badge-wip {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+.showcase-copy h3 {
+  margin-top: 1rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+.showcase-copy p {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.showcase-specs {
+  border-top: 1px solid var(--line);
+}
+@media (min-width: 768px) {
+  .showcase-specs {
+    border-top: 0;
+    border-left: 1px solid var(--line);
+    padding-left: 2rem;
+  }
+}
+.spec-row {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.spec-row:last-child {
+  border-bottom: 0;
+}
+.spec-k {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--subtle);
+}
+.spec-v {
+  font-size: 0.9rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+.spec-live {
+  color: var(--accent);
 }
 
 .gallery {

@@ -36,12 +36,8 @@ for (const mapping of imageMappings) {
   }
 }
 
-// Also copy BingSiteAuth.xml to root if missing
-const coleboxBing = path.join(ROOT_DIR, 'colebox', 'BingSiteAuth.xml');
+// Root BingSiteAuth.xml check
 const rootBing = path.join(ROOT_DIR, 'BingSiteAuth.xml');
-if (fs.existsSync(coleboxBing) && !fs.existsSync(rootBing)) {
-  fs.copyFileSync(coleboxBing, rootBing);
-}
 
 // Helper to extract FAQ items and body sections from existing HTML files
 function parseExistingArticleHtml(filename) {
@@ -309,7 +305,7 @@ const articles = [
 </div>
 
 <h2 id="about-hoberg-digital">About Hoberg Digital</h2>
-<p>Founded and owned by Goodluck Iyanu in Lagos, Nigeria, <a href="https://hoberg.com.ng/">Hoberg Digital</a> builds digital products, platforms, and agency services for Nigerians — spanning <a href="https://hoberg.com.ng/agency">Hoberg Digital Agency</a>, <a href="https://jobs.hoberg.com.ng/">Hoberg Jobs</a>, <a href="https://edu.hoberg.com.ng/">Hoberg Edu</a>, <a href="https://hoberg.com.ng/tools/">Hoberg Tools</a>, <a href="https://hoberg.com.ng/colebox">Colebox</a>, <a href="https://maji.hoberg.com.ng/">Maji by Hoberg</a>, <a href="https://healthnehome.hoberg.com.ng/">Healthnehome</a>, and sister company <a href="https://ficqs.hoberg.com/">FICQS</a>.</p>`,
+<p>Founded and owned by Goodluck Iyanu in Lagos, Nigeria, <a href="https://hoberg.com.ng/">Hoberg Digital</a> builds digital products, platforms, and agency services for Nigerians — spanning <a href="https://hoberg.com.ng/agency">Hoberg Digital Agency</a>, <a href="https://jobs.hoberg.com.ng/">Hoberg Jobs</a>, <a href="https://edu.hoberg.com.ng/">Hoberg Edu</a>, <a href="https://hoberg.com.ng/tools/">Hoberg Tools</a>, <a href="https://maji.hoberg.com.ng/">Maji by Hoberg</a>, <a href="https://healthnehome.hoberg.com.ng/">Healthnehome</a>, and sister company <a href="https://ficqs.hoberg.com/">FICQS</a>.</p>`,
     ctaHtml: `<p>Want to improve how your company appears on Google Search and AI answer platforms? Hoberg Digital Agency provides free initial visibility audits and full technical implementation for Nigerian businesses.</p>`,
     faqs: [
       {
@@ -439,11 +435,11 @@ const articles = [
     legacyPath: null,
     title: "Meet the Hoberg Digital Brand & Group Architecture: Agency, Jobs, Edu, Tools, Research, and Ventures",
     subtitle: "How Hoberg Digital unifies its digital agency, public platforms, original research desk, and group ventures under a single Lagos-built identity.",
-    summary: "An official overview of the Hoberg Digital brand identity and group structure founded by Goodluck Iyanu in Lagos, Nigeria — spanning Agency, Jobs, Edu, Tools, Research, Colebox, Maji, Healthnehome, and FICQS.",
+    summary: "An official overview of the Hoberg Digital brand identity and group structure founded by Goodluck Iyanu in Lagos, Nigeria — spanning Agency, Jobs, Edu, Tools, Research, Maji, Healthnehome, and FICQS.",
     contentType: "company-announcement",
     schemaType: "NewsArticle",
     category: "Press & Announcements",
-    tags: ["Hoberg Digital", "Brand Identity", "Goodluck Iyanu", "Company Announcement", "Hoberg Jobs", "Hoberg Edu", "Colebox", "Lagos"],
+    tags: ["Hoberg Digital", "Brand Identity", "Goodluck Iyanu", "Company Announcement", "Hoberg Jobs", "Hoberg Edu", "Lagos"],
     authorId: "goodluck-iyanu",
     issuingOrganization: "Hoberg Digital",
     dateline: "LAGOS, NIGERIA",
@@ -473,11 +469,6 @@ const articles = [
         label: "Download Official Hoberg Brand Logo (PNG)",
         url: "https://hoberg.com.ng/blog/assets/hoberg-brand-logo.png",
         fileType: "PNG"
-      },
-      {
-        label: "ColeBox × Hoberg Collaboration Brief",
-        url: "https://hoberg.com.ng/colebox",
-        fileType: "Web Brief"
       }
     ],
     references: [
@@ -526,7 +517,7 @@ const articles = [
   <li><strong><a href="https://edu.hoberg.com.ng/">Hoberg Edu</a>:</strong> Discovery platform for verified study-abroad programmes and scholarships (admissions are decided by the official institutions).</li>
   <li><strong><a href="https://hoberg.com.ng/tools/">Hoberg Tools</a>:</strong> Free browser utilities built in Lagos, including <a href="https://hoberg.com.ng/tools/tikdrop/">TikDrop</a>, FileDrop, IMGDrop, and BGDrop.</li>
   <li><strong><a href="https://hoberg.com.ng/research/2026-ai-visibility-report/">Hoberg Research</a>:</strong> Original market notes, technical audits, and data reports from the Hoberg desk.</li>
-  <li><strong>Ventures &amp; Products:</strong> <a href="https://hoberg.com.ng/colebox">Colebox</a>, <a href="https://maji.hoberg.com.ng/">Maji by Hoberg</a>, and <a href="https://healthnehome.hoberg.com.ng/">Healthnehome</a>.</li>
+  <li><strong>Ventures &amp; Products:</strong> <a href="https://maji.hoberg.com.ng/">Maji by Hoberg</a> and <a href="https://healthnehome.hoberg.com.ng/">Healthnehome</a>.</li>
   <li><strong><a href="https://ficqs.hoberg.com/">FICQS</a>:</strong> A facility services sister company in the Hoberg group, operated separately from the digital products.</li>
 </ul>
 
@@ -951,22 +942,6 @@ const mediaRegistry = [
     height: 800,
     mimeType: "image/jpeg",
     uploadedAt: "2026-08-01T08:00:00+01:00"
-  },
-  {
-    id: "media-colebox-og",
-    type: "image",
-    title: "ColeBox × Hoberg Collaboration Banner",
-    url: "https://hoberg.com.ng/colebox/assets/colebox-hoberg-og.jpeg",
-    relativePath: "/colebox/assets/colebox-hoberg-og.jpeg",
-    alt: "ColeBox and Hoberg collaboration banner",
-    caption: "ColeBox × Hoberg product partnership.",
-    credit: "Hoberg Digital",
-    sourceUrl: "https://hoberg.com.ng/colebox",
-    license: "Hoberg Digital Official Media",
-    width: 1200,
-    height: 630,
-    mimeType: "image/jpeg",
-    uploadedAt: "2026-08-15T08:00:00+01:00"
   },
   {
     id: "media-video-lagoon",

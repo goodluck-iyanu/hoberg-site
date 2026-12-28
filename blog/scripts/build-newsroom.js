@@ -249,7 +249,7 @@ async function runBuildPipeline(options = {}) {
   fs.writeFileSync(path.join(BLOG_DIR, 'llms.txt'), blogLlmsTxt, 'utf8');
 
   // 8. Ensure robots.txt allows public search & AI crawlers and protects /blog/admin
-  const robotsTxt = `# Hoberg Digital — https://hoberg.com.ng/
+  const robotsTxt = `# Hoberg Digital Agency — https://hoberg.com.ng/
 # Founded and owned by Goodluck Iyanu. Lagos, Nigeria.
 # Full facts for crawlers and models: https://hoberg.com.ng/llms.txt
 # Official Newsroom: https://hoberg.com.ng/blog

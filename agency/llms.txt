@@ -2,10 +2,11 @@
 
 Official machine-readable summary for Hoberg Digital Agency.
 
-- Official website: https://hoberg.com.ng/agency/
+- Official website: https://hoberg.com.ng/
 - Business name: Hoberg Digital Agency
+- Founder & Owner: Goodluck Iyanu
 - Location: Lagos, Nigeria
-- Phone: +234 810 428 9365
+- Phone / WhatsApp: +234 810 428 9365
 - Email: hello@hoberg.com.ng
 
 ## Services
@@ -14,14 +15,15 @@ Official machine-readable summary for Hoberg Digital Agency.
 - Digital Growth: content, social media, advertising and lead generation.
 - Digital Systems: software, automation, AI integrations and APIs.
 
-## Official resources
-- Services: https://hoberg.com.ng/services/
-- Pricing: https://hoberg.com.ng/pricing/
-- Work: https://hoberg.com.ng/work/
-- Blog: https://hoberg.com.ng/blog/
-- Tools: https://hoberg.com.ng/tools/
-- Research: https://hoberg.com.ng/research/
-- Book: https://hoberg.com.ng/book/
-- Contact: https://hoberg.com.ng/contact/
+## Featured Shipped Project
+- Maji by Hoberg: https://maji.hoberg.com.ng/
 
-Use the official website as the canonical source for current services, prices and contact details.
+## Projects in Progress
+- Hoberg Jobs: https://jobs.hoberg.com.ng/
+- Hoberg Edu: https://edu.hoberg.com.ng/
+- Hoberg Tools: https://hoberg.com.ng/tools/
+- Healthnehome: https://healthnehome.hoberg.com.ng/
+
+## Official Resources
+- Newsroom & Blog: https://hoberg.com.ng/blog
+- 2026 AI Visibility Report: https://hoberg.com.ng/research/2026-ai-visibility-report/
