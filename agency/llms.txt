@@ -18,12 +18,6 @@ Official machine-readable summary for Hoberg Digital Agency.
 ## Featured Shipped Project
 - Maji by Hoberg: https://maji.hoberg.com.ng/
 
-## Projects in Progress
-- Hoberg Jobs: https://jobs.hoberg.com.ng/
-- Hoberg Edu: https://edu.hoberg.com.ng/
-- Hoberg Tools: https://hoberg.com.ng/tools/
-- Healthnehome: https://healthnehome.hoberg.com.ng/
-
 ## Official Resources
 - Newsroom & Blog: https://hoberg.com.ng/blog
 - 2026 AI Visibility Report: https://hoberg.com.ng/research/2026-ai-visibility-report/

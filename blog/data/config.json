@@ -118,12 +118,8 @@
     { "name": "Digital Visibility", "url": "https://hoberg.com.ng/services/digital-visibility/", "category": "Services" },
     { "name": "Digital Growth", "url": "https://hoberg.com.ng/services/digital-growth/", "category": "Services" },
     { "name": "Digital Systems", "url": "https://hoberg.com.ng/services/digital-systems/", "category": "Services" },
-    { "name": "Maji by Hoberg (Shipped)", "url": "https://maji.hoberg.com.ng/", "category": "Shipped Work" },
+    { "name": "Maji by Hoberg", "url": "https://maji.hoberg.com.ng/", "category": "Shipped Work" },
     { "name": "Hoberg Research", "url": "https://hoberg.com.ng/research/2026-ai-visibility-report/", "category": "Research" },
-    { "name": "Hoberg Jobs (In Progress)", "url": "https://jobs.hoberg.com.ng/", "category": "In Progress" },
-    { "name": "Hoberg Edu (In Progress)", "url": "https://edu.hoberg.com.ng/", "category": "In Progress" },
-    { "name": "Hoberg Tools (In Progress)", "url": "https://hoberg.com.ng/tools/", "category": "In Progress" },
-    { "name": "Healthnehome (In Progress)", "url": "https://healthnehome.hoberg.com.ng/", "category": "In Progress" },
     { "name": "FICQS", "url": "https://ficqs.hoberg.com/", "category": "Sister Company" }
   ]
 }

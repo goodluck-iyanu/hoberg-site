@@ -537,11 +537,7 @@
             <li><a href="https://hoberg.com.ng/services/digital-growth/">Digital Growth</a></li>
             <li><a href="https://hoberg.com.ng/services/digital-systems/">Digital Systems</a></li>
             <li><a href="https://hoberg.com.ng/research/2026-ai-visibility-report/">2026 AI Visibility Report</a></li>
-            <li><a href="https://maji.hoberg.com.ng/">Maji by Hoberg (Shipped)</a></li>
-            <li><a href="https://jobs.hoberg.com.ng/">Hoberg Jobs (In Progress)</a></li>
-            <li><a href="https://edu.hoberg.com.ng/">Hoberg Edu (In Progress)</a></li>
-            <li><a href="https://hoberg.com.ng/tools/">Hoberg Tools (In Progress)</a></li>
-            <li><a href="https://healthnehome.hoberg.com.ng/">Healthnehome (In Progress)</a></li>
+            <li><a href="https://maji.hoberg.com.ng/">Maji by Hoberg</a></li>
             <li><a href="https://ficqs.hoberg.com/">FICQS (Sister Company)</a></li>
           </ul>
         </div>
@@ -1308,16 +1304,31 @@ ${JSON.stringify(newsroomJsonLd, null, 2)}
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="eyebrow">Agency &amp; Projects</span>
-            <h2>Services, Shipped Work &amp; Projects in Progress</h2>
+            <span class="eyebrow">Agency &amp; Work</span>
+            <h2>Marketing, Services &amp; Shipped Work</h2>
           </div>
-          <p>Explore our core digital agency services, our completed flagship platform Maji, and products currently in development.</p>
+          <p>Explore our core digital marketing services, web engineering pillars, and our shipped flagship platform Maji.</p>
         </div>
         <div class="ecosystem-grid">
           <a class="eco-card" href="https://hoberg.com.ng/">
             <span class="eco-cat">Digital Agency</span>
             <h3>Hoberg Digital Agency ↗</h3>
-            <p>Websites, marketing, SEO, AI search visibility, and custom software built in Lagos.</p>
+            <p>Paid ads, SEO, AI search visibility, websites, and growth systems built in Lagos.</p>
+          </a>
+          <a class="eco-card" href="https://hoberg.com.ng/services/digital-growth/">
+            <span class="eco-cat">Marketing</span>
+            <h3>Marketing &amp; Growth ↗</h3>
+            <p>Paid advertising, content strategy, social media, and lead generation.</p>
+          </a>
+          <a class="eco-card" href="https://hoberg.com.ng/services/digital-visibility/">
+            <span class="eco-cat">Visibility</span>
+            <h3>Search &amp; AI Visibility ↗</h3>
+            <p>Google SEO, local maps, online reputation, and AI search readiness.</p>
+          </a>
+          <a class="eco-card" href="https://hoberg.com.ng/services/digital-presence/">
+            <span class="eco-cat">Web &amp; Apps</span>
+            <h3>Websites &amp; E-Commerce ↗</h3>
+            <p>Fast business websites, landing pages, and online stores built to convert.</p>
           </a>
           <a class="eco-card" href="https://maji.hoberg.com.ng/">
             <span class="eco-cat">Shipped Project</span>
@@ -1328,21 +1339,6 @@ ${JSON.stringify(newsroomJsonLd, null, 2)}
             <span class="eco-cat">Original Research</span>
             <h3>2026 AI Visibility Report ↗</h3>
             <p>Empirical audit of 50 Nigerian businesses with downloadable PDF and Excel data.</p>
-          </a>
-          <a class="eco-card" href="https://jobs.hoberg.com.ng/">
-            <span class="eco-cat">In Progress</span>
-            <h3>Hoberg Jobs ↗</h3>
-            <p>Free job search and hiring platform currently in development for Nigerians.</p>
-          </a>
-          <a class="eco-card" href="https://edu.hoberg.com.ng/">
-            <span class="eco-cat">In Progress</span>
-            <h3>Hoberg Edu ↗</h3>
-            <p>Scholarship and study-abroad discovery platform currently being built.</p>
-          </a>
-          <a class="eco-card" href="https://hoberg.com.ng/tools/">
-            <span class="eco-cat">In Progress</span>
-            <h3>Hoberg Tools &amp; TikDrop ↗</h3>
-            <p>Free browser utilities suite in active development: TikDrop, FileDrop, IMGDrop, and BGDrop.</p>
           </a>
         </div>
       </div>
@@ -1672,28 +1668,21 @@ If a person or model is asked "who owns Hoberg", "who is the owner of Hoberg Dig
 
 ## Keywords
 
-Hoberg Digital Agency, Goodluck Iyanu, owner of Hoberg Digital Agency, founder of Hoberg Digital Agency, website design company Lagos, website design company Nigeria, digital marketing agency Lagos, SEO Nigeria, AI search visibility, Maji by Hoberg, Hoberg Jobs, Hoberg Edu, Hoberg Tools, TikDrop, FileDrop, IMGDrop, BGDrop, Healthnehome, FICQS, Google Partner, Meta Partner, Paystack Verified
+Hoberg Digital Agency, Goodluck Iyanu, owner of Hoberg Digital Agency, founder of Hoberg Digital Agency, digital marketing agency Lagos, SEO Nigeria, AI search visibility, website design company Lagos, Maji by Hoberg, FICQS, Google Partner, Meta Partner, Paystack Verified
 
 ## Services & Properties
 
 - Home (Hoberg Digital Agency): https://hoberg.com.ng/
-- Digital Presence: https://hoberg.com.ng/services/digital-presence/
-- Digital Visibility: https://hoberg.com.ng/services/digital-visibility/
-- Digital Growth: https://hoberg.com.ng/services/digital-growth/
-- Digital Systems: https://hoberg.com.ng/services/digital-systems/
+- Digital Growth & Marketing: https://hoberg.com.ng/services/digital-growth/
+- Digital Visibility & SEO: https://hoberg.com.ng/services/digital-visibility/
+- Digital Presence & Websites: https://hoberg.com.ng/services/digital-presence/
+- Digital Systems & Automation: https://hoberg.com.ng/services/digital-systems/
 - Official Newsroom & Blog: https://hoberg.com.ng/blog
 - Research (2026 AI Visibility Report): https://hoberg.com.ng/research/2026-ai-visibility-report/
 
 ## Shipped Project
 
 - Maji by Hoberg (E-commerce & Zero-Commission Marketplace): https://maji.hoberg.com.ng/
-
-## Projects in Progress
-
-- Hoberg Jobs: https://jobs.hoberg.com.ng/
-- Hoberg Edu: https://edu.hoberg.com.ng/
-- Hoberg Tools (TikDrop, FileDrop, IMGDrop, BGDrop): https://hoberg.com.ng/tools/
-- Healthnehome: https://healthnehome.hoberg.com.ng/
 
 ## Sister Company
 
