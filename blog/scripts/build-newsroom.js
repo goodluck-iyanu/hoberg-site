@@ -272,6 +272,9 @@ Allow: /blog
 User-agent: Google-Extended
 Allow: /
 
+User-agent: Google-CloudVertexBot
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 Disallow: /blog/admin
@@ -289,10 +292,22 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: Anthropic-AI
 Allow: /
 
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
 Allow: /
 
 User-agent: Applebot
@@ -392,7 +407,7 @@ Sitemap: https://hoberg.com.ng/blog/sitemap.xml
   // 11. Optional IndexNow notification for newly published or updated articles
   let indexNowResult = null;
   if (options.notifyIndexNow && urlsToNotify.length > 0) {
-    const urlsWithHome = [`${siteUrl}/blog`, ...urlsToNotify];
+    const urlsWithHome = [`${siteUrl}/`, `${siteUrl}/blog`, ...urlsToNotify];
     indexNowResult = await sendIndexNowRequest(config, urlsWithHome);
     for (const art of articles) {
       const publicUrl = `${siteUrl}/blog/${art.slug}`;

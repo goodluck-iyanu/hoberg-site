@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Hoberg Digital Newsroom</title>
-  <subtitle>Official press releases, company announcements, research, and guides from Hoberg Digital in Lagos, Nigeria.</subtitle>
+  <title>Hoberg Digital Agency Newsroom</title>
+  <subtitle>Official press releases, company announcements, research, and marketing guides from Hoberg Digital Agency in Lagos, Nigeria.</subtitle>
   <link href="https://hoberg.com.ng/blog/atom.xml" rel="self" type="application/atom+xml" />
   <link href="https://hoberg.com.ng/blog" rel="alternate" type="text/html" />
   <id>https://hoberg.com.ng/blog/</id>
   <updated>2026-11-02T01:11:31.651Z</updated>
   <author>
-    <name>Hoberg Digital</name>
+    <name>Hoberg Digital Agency</name>
     <uri>https://hoberg.com.ng/</uri>
   </author>
   <entry>

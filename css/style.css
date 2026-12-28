@@ -212,12 +212,15 @@ p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 2.75rem;
-  padding: 0 1.25rem;
+  height: 2.85rem;
+  padding: 0 1.35rem;
   border-radius: 12px;
   font-size: 0.875rem;
-  font-weight: 500;
-  transition: opacity var(--quick) var(--ease), background var(--quick) var(--ease), transform var(--quick) var(--ease);
+  font-weight: 600;
+  transition: opacity var(--quick) var(--ease), background var(--quick) var(--ease), border-color var(--quick) var(--ease), transform var(--quick) var(--ease), box-shadow var(--quick) var(--ease);
+}
+.btn:hover {
+  transform: translateY(-1px);
 }
 .btn:active {
   transform: scale(0.98);
@@ -225,26 +228,33 @@ p {
 .btn-accent {
   background: var(--accent);
   color: var(--accent-fg);
+  box-shadow: 0 6px 20px rgb(200 16 46 / 0.34);
 }
 .btn-accent:hover {
-  opacity: 0.9;
+  background: #ad0d27;
+  box-shadow: 0 8px 24px rgb(200 16 46 / 0.42);
 }
 .btn-ghost {
-  border: 1px solid rgb(255 253 248 / 0.35);
-  background: rgb(255 253 248 / 0.1);
+  border: 1px solid rgb(255 253 248 / 0.38);
+  background: rgb(23 21 19 / 0.35);
+  backdrop-filter: blur(8px);
   color: var(--paper);
 }
 .btn-ghost:hover {
-  background: rgb(255 253 248 / 0.2);
+  background: rgb(255 253 248 / 0.18);
+  border-color: rgb(255 253 248 / 0.6);
 }
 .btn-paper {
   background: var(--paper);
   color: var(--ink);
 }
 .btn-outline {
-  border: 1px solid rgb(23 21 19 / 0.2);
-  background: var(--paper);
+  border: 1px solid rgb(23 21 19 / 0.22);
+  background: var(--surface);
   color: var(--ink);
+}
+.btn-outline:hover {
+  border-color: var(--ink);
 }
 .btn-sm {
   height: 2.25rem;
@@ -264,6 +274,7 @@ p {
   position: relative;
   min-height: 100svh;
   overflow: hidden;
+  background: var(--ink);
   border-bottom: 1px solid var(--line);
 }
 .hero video {
@@ -276,7 +287,7 @@ p {
 .hero-wash {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgb(23 21 19 / 0.75), rgb(23 21 19 / 0.25) 45%, rgb(23 21 19 / 0.9));
+  background: linear-gradient(to bottom, rgb(23 21 19 / 0.8), rgb(23 21 19 / 0.38) 45%, rgb(23 21 19 / 0.92));
 }
 .hero-copy {
   position: relative;
@@ -903,12 +914,18 @@ footer {
   align-items: center;
   gap: 0.5rem;
   height: 3rem;
-  padding: 0 1rem;
+  padding: 0 1.15rem;
   border-radius: 999px;
   background: var(--accent);
   color: var(--accent-fg);
   font-size: 0.875rem;
-  font-weight: 500;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgb(23 21 19 / 0.28);
+  transition: transform var(--quick) var(--ease), background var(--quick) var(--ease);
+}
+.fab:hover {
+  background: #ad0d27;
+  transform: translateY(-2px);
 }
 @media (min-width: 640px) {
   .fab {

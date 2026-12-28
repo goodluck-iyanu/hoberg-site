@@ -1,13 +1,13 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Hoberg Digital Newsroom",
+  "title": "Hoberg Digital Agency Newsroom",
   "home_page_url": "https://hoberg.com.ng/blog",
   "feed_url": "https://hoberg.com.ng/blog/feed.json",
-  "description": "Official press releases, product launches, original research, and digital guides from Hoberg Digital in Lagos, Nigeria.",
+  "description": "Official press releases, product launches, original research, and marketing guides from Hoberg Digital Agency in Lagos, Nigeria.",
   "language": "en-NG",
   "authors": [
     {
-      "name": "Hoberg Digital",
+      "name": "Hoberg Digital Agency",
       "url": "https://hoberg.com.ng/"
     }
   ],

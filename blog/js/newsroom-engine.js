@@ -957,15 +957,15 @@ ${JSON.stringify(jsonLd, null, 2)}
           ${tagsHtml}
 
           <div class="article-cta" id="work-with-hoberg">
-            <h2>Work With Hoberg Digital</h2>
+            <h2>Work With Hoberg Digital Agency</h2>
             ${
               article.ctaHtml ||
-              `<p>Hoberg Digital builds websites, apps, SEO, AI search visibility, and growth systems for Nigerian businesses from Lagos, Nigeria.</p>`
+              `<p>Hoberg Digital Agency drives measurable growth through paid ads, SEO, AI search visibility, high-converting websites, and automation from Lagos, Nigeria.</p>`
             }
             <div class="hero-actions" style="justify-content:flex-start; margin-top:20px; margin-bottom:0;">
-              <a class="btn btn-primary" href="https://wa.me/2348104289365" target="_blank" rel="noopener">WhatsApp +234 810 428 9365</a>
-              <a class="btn btn-outline" href="https://hoberg.com.ng/agency">Explore Hoberg Agency</a>
-              <a class="btn btn-outline" href="/blog">Back to Newsroom</a>
+              <a class="btn btn-primary" href="https://hoberg.com.ng/#audit">Get Free 48-Hr Growth Audit</a>
+              <a class="btn btn-outline" href="https://hoberg.com.ng/services/">Explore Services</a>
+              <a class="btn btn-outline" href="https://wa.me/2348104289365" target="_blank" rel="noopener">WhatsApp +234 810 428 9365</a>
             </div>
           </div>
 
@@ -1529,6 +1529,15 @@ ${articleUrlNodes}
         const author = getAuthorMeta(a.authorId, authors, config);
         const typeMeta = getContentTypeMeta(a.contentType, config);
         const imgUrl = (a.featuredImage && a.featuredImage.url) || '';
+        const imgExt = imgUrl.split('?')[0].split('.').pop().toLowerCase();
+        const imgMime =
+          imgExt === 'png'
+            ? 'image/png'
+            : imgExt === 'webp'
+            ? 'image/webp'
+            : imgExt === 'gif'
+            ? 'image/gif'
+            : 'image/jpeg';
         return `    <item>
       <title>${escapeXml(a.title)}</title>
       <link>${escapeXml(url)}</link>
@@ -1538,7 +1547,7 @@ ${articleUrlNodes}
       <category>${escapeXml(a.category || 'Newsroom')}</category>
       <category>${escapeXml(typeMeta.label)}</category>
       <description>${escapeXml(a.summary || a.subtitle || '')}</description>
-      ${imgUrl ? `<enclosure url="${escapeXml(imgUrl)}" type="image/jpeg" length="0" />` : ''}
+      ${imgUrl ? `<enclosure url="${escapeXml(imgUrl)}" type="${imgMime}" length="0" />` : ''}
     </item>`;
       })
       .join('\n');
@@ -1548,9 +1557,9 @@ ${articleUrlNodes}
      xmlns:atom="http://www.w3.org/2005/Atom"
      xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>Hoberg Digital Newsroom</title>
+    <title>Hoberg Digital Agency Newsroom</title>
     <link>${escapeXml(siteUrl)}/blog</link>
-    <description>Official press releases, company announcements, AI visibility research, product launches, and guides from Hoberg Digital in Lagos, Nigeria.</description>
+    <description>Official press releases, company announcements, AI visibility research, product launches, and marketing guides from Hoberg Digital Agency in Lagos, Nigeria.</description>
     <language>en-ng</language>
     <lastBuildDate>${escapeXml(formatDateRfc822(updatedIso))}</lastBuildDate>
     <atom:link href="${escapeXml(siteUrl)}/blog/feed.xml" rel="self" type="application/rss+xml" />
@@ -1580,14 +1589,14 @@ ${rssItems}
 
     const atomXml = `<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Hoberg Digital Newsroom</title>
-  <subtitle>Official press releases, company announcements, research, and guides from Hoberg Digital in Lagos, Nigeria.</subtitle>
+  <title>Hoberg Digital Agency Newsroom</title>
+  <subtitle>Official press releases, company announcements, research, and marketing guides from Hoberg Digital Agency in Lagos, Nigeria.</subtitle>
   <link href="${escapeXml(siteUrl)}/blog/atom.xml" rel="self" type="application/atom+xml" />
   <link href="${escapeXml(siteUrl)}/blog" rel="alternate" type="text/html" />
   <id>${escapeXml(siteUrl)}/blog/</id>
   <updated>${escapeXml(updatedIso)}</updated>
   <author>
-    <name>Hoberg Digital</name>
+    <name>Hoberg Digital Agency</name>
     <uri>${escapeXml(siteUrl)}/</uri>
   </author>
 ${atomEntries}
@@ -1596,15 +1605,15 @@ ${atomEntries}
 
     const jsonFeedObj = {
       version: 'https://jsonfeed.org/version/1.1',
-      title: 'Hoberg Digital Newsroom',
+      title: 'Hoberg Digital Agency Newsroom',
       home_page_url: `${siteUrl}/blog`,
       feed_url: `${siteUrl}/blog/feed.json`,
       description:
-        'Official press releases, product launches, original research, and digital guides from Hoberg Digital in Lagos, Nigeria.',
+        'Official press releases, product launches, original research, and marketing guides from Hoberg Digital Agency in Lagos, Nigeria.',
       language: 'en-NG',
       authors: [
         {
-          name: 'Hoberg Digital',
+          name: 'Hoberg Digital Agency',
           url: `${siteUrl}/`
         }
       ],
