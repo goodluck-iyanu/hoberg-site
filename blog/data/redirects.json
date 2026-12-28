@@ -1,5 +1,12 @@
 [
   {
+    "from": "/blog/hoberg-next-1-0",
+    "to": "/blog/hoberg-next1-0",
+    "type": 301,
+    "reason": "Redirect hyphenated variant to canonical /blog/hoberg-next1-0 URL.",
+    "createdAt": "2026-12-28T23:36:00+01:00"
+  },
+  {
     "from": "/blog/articles/best-website-design-company-nigeria.html",
     "to": "/blog/best-website-design-company-nigeria",
     "type": 301,
