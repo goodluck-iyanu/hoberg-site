@@ -30,7 +30,7 @@
       href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Outfit:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/style.css?v=20261229d" />
+    <link rel="stylesheet" href="/css/style.css?v=20261229e" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Hoberg Digital Agency" />
     <meta property="og:title" content="Hoberg Digital Agency | Marketing That Turns Attention Into Revenue" />
@@ -202,18 +202,70 @@
         </nav>
         <div class="header-actions">
           <a class="btn btn-sm btn-accent wa-desktop" href="#audit">Free Audit</a>
-          <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">Menu</button>
+          <button
+            class="sm-toggle"
+            id="smToggle"
+            type="button"
+            aria-expanded="false"
+            aria-label="Open menu"
+            aria-controls="staggered-menu-panel"
+          >
+            <span class="sm-toggle-textWrap" aria-hidden="true">
+              <span class="sm-toggle-textInner">
+                <span class="sm-toggle-line">Menu</span>
+              </span>
+            </span>
+            <span class="sm-icon" aria-hidden="true">
+              <span class="sm-icon-line"></span>
+              <span class="sm-icon-line sm-icon-line-v"></span>
+            </span>
+          </button>
         </div>
       </div>
-      <nav class="mobile-nav" aria-label="Mobile">
-        <a href="#services">Marketing &amp; Services</a>
-        <a href="#work">Our Work (Maji)</a>
-        <a href="#audit">Free Audit</a>
-        <a href="https://hoberg.com.ng/research/2026-ai-visibility-report/">Research</a>
-        <a href="https://hoberg.com.ng/blog">Blog</a>
-        <a class="btn btn-accent" href="#audit" style="margin-top: 0.75rem">Get Free Audit</a>
-      </nav>
     </header>
+
+    <!-- Branded Hoberg Mobile Staggered Menu (< 768px) -->
+    <div id="staggeredMenu" class="staggered-menu-wrapper" data-position="right">
+      <div class="sm-prelayers" aria-hidden="true">
+        <div class="sm-prelayer sm-prelayer--obsidian"></div>
+        <div class="sm-prelayer sm-prelayer--crimson"></div>
+      </div>
+      <aside id="staggered-menu-panel" class="staggered-menu-panel" aria-hidden="true" aria-label="Mobile navigation">
+        <div class="sm-panel-inner">
+          <p class="sm-panel-kicker">Hoberg Digital Agency · Lagos</p>
+          <ul class="sm-panel-list" role="list" data-numbering="true">
+            <li class="sm-panel-itemWrap">
+              <a class="sm-panel-item" href="#services" data-index="1"><span class="sm-panel-itemLabel">Services</span></a>
+            </li>
+            <li class="sm-panel-itemWrap">
+              <a class="sm-panel-item" href="#work" data-index="2"><span class="sm-panel-itemLabel">Our Work</span></a>
+            </li>
+            <li class="sm-panel-itemWrap">
+              <a class="sm-panel-item" href="#audit" data-index="3"><span class="sm-panel-itemLabel">Free Audit</span></a>
+            </li>
+            <li class="sm-panel-itemWrap">
+              <a class="sm-panel-item" href="/research/2026-ai-visibility-report/" data-index="4"><span class="sm-panel-itemLabel">Research</span></a>
+            </li>
+            <li class="sm-panel-itemWrap">
+              <a class="sm-panel-item" href="/blog" data-index="5"><span class="sm-panel-itemLabel">Newsroom</span></a>
+            </li>
+          </ul>
+          <div class="sm-panel-cta">
+            <a class="btn btn-accent" href="#audit" style="width: 100%">Get Free 48-Hr Growth Audit →</a>
+          </div>
+          <div class="sm-socials" aria-label="Connect with Hoberg">
+            <h3 class="sm-socials-title">Connect</h3>
+            <ul class="sm-socials-list" role="list">
+              <li><a class="sm-socials-link" href="https://wa.me/2348104289365" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+              <li><a class="sm-socials-link" href="https://www.instagram.com/hoberg.com.ng" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a class="sm-socials-link" href="https://www.tiktok.com/@hoberg.ng" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+              <li><a class="sm-socials-link" href="https://x.com/hoberglagos" target="_blank" rel="noopener noreferrer">X</a></li>
+              <li><a class="sm-socials-link" href="https://www.linkedin.com/in/goodluck-iyanu-54b63b434" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
 
     <main>
       <section class="hero">
@@ -489,7 +541,9 @@
       aria-label="Message Hoberg Digital Agency on WhatsApp"
       >WhatsApp</a
     >
-    <script defer src="/js/particle-rays.js?v=20261229d"></script>
-    <script src="/js/main.js?v=20261229d"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script defer src="/js/staggered-menu.js?v=20261229e"></script>
+    <script defer src="/js/particle-rays.js?v=20261229e"></script>
+    <script src="/js/main.js?v=20261229e"></script>
   </body>
 </html>
