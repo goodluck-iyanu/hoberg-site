@@ -294,11 +294,11 @@ void main() {
     return {
       color: rgb('#ff314a'),        // Hoberg signature crimson beam
       particleColor: rgb('#f3b659'), // Selective warm gold / ember dust
-      intensity: 1.08,
-      spread: isSmall ? 1.15 : 1.05,
-      length: 1.06,
-      originX: isSmall ? 0.5 : 0.62,
-      angle: ((isSmall ? 0 : -14) * Math.PI) / 180,
+      intensity: 1.15,
+      spread: isSmall ? 1.05 : 1.12,
+      length: 1.12,
+      originX: isSmall ? 0.82 : 0.88,
+      angle: ((isSmall ? -10 : -20) * Math.PI) / 180,
       rayCount: isSmall ? 9 : 13,
       particleCount: isSmall ? 6500 : 16500,
       particleSize: 1.05,

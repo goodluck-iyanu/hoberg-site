@@ -314,8 +314,8 @@ p {
   z-index: 2;
   pointer-events: none;
   background:
-    radial-gradient(circle at 65% 22%, rgb(200 16 46 / 0.14), transparent 52%),
-    linear-gradient(to bottom, rgb(7 7 7 / 0.45), rgb(7 7 7 / 0.24) 48%, rgb(7 7 7 / 0.92) 100%);
+    radial-gradient(circle at 88% 18%, rgb(200 16 46 / 0.16), transparent 52%),
+    linear-gradient(to bottom, rgb(7 7 7 / 0.42), rgb(7 7 7 / 0.22) 48%, rgb(7 7 7 / 0.92) 100%);
 }
 .hero-copy {
   position: relative;
@@ -325,39 +325,6 @@ p {
   flex-direction: column;
   justify-content: flex-end;
   padding: 6.5rem 0 3.25rem;
-}
-.hero-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.65rem 1.25rem;
-}
-.hero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.34rem 0.78rem;
-  border-radius: 999px;
-  border: 1px solid rgb(255 253 248 / 0.2);
-  background: rgb(7 7 7 / 0.45);
-  backdrop-filter: blur(8px);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #f0b35e;
-}
-.hero-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 10px var(--accent);
-  animation: heroPulse 2.2s ease-in-out infinite;
-}
-@keyframes heroPulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.55; transform: scale(0.8); }
 }
 .kicker {
   margin: 0;
