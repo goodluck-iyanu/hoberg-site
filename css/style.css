@@ -112,16 +112,6 @@ p {
 .site-header.is-clear .menu-btn {
   color: var(--paper);
 }
-.header-rule {
-  display: none;
-  position: absolute;
-  inset: auto 0 0;
-  height: 1px;
-  background: rgb(200 16 46 / 0.8);
-}
-.site-header.is-clear .header-rule {
-  display: block;
-}
 .header-inner {
   display: flex;
   align-items: center;
@@ -346,14 +336,6 @@ p {
   letter-spacing: -0.03em;
   color: var(--paper);
   text-shadow: 0 10px 36px rgb(0 0 0 / 0.48);
-}
-.rule {
-  display: block;
-  margin-top: 1.35rem;
-  width: 6.5rem;
-  height: 2px;
-  background: linear-gradient(90deg, var(--accent) 0%, #f0b35e 100%);
-  transform-origin: left;
 }
 .hero-lead {
   margin: 1.25rem 0 0;
@@ -1067,19 +1049,12 @@ footer {
 .sr-clip.is-in .clip-up {
   animation: clip-up 700ms var(--ease) both;
 }
-.sr:not(.is-in) .rule {
-  transform: scaleX(0);
-}
-.sr.is-in .rule {
-  animation: rule-in 800ms var(--ease) both;
-}
 
 @media (prefers-reduced-motion: reduce) {
   .ken,
   .sr-rise.is-in,
   .sr-track.is-in,
-  .sr-clip.is-in .clip-up,
-  .sr.is-in .rule {
+  .sr-clip.is-in .clip-up {
     animation: none;
   }
   .sr-rise:not(.is-in),
