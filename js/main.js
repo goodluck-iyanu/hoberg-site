@@ -185,4 +185,63 @@
       });
     });
   }
+
+  /*
+   * From Uiverse.io by anand_4957 - https://uiverse.io/anand_4957/moody-ladybug-99
+   * MIT License, Copyright (c) anand_4957 (Anand Kotadiya)
+   * Plays pre-navigation speeder launch animation on red hero/header CTA clicks.
+   */
+  const speederOverlay = document.getElementById("speederLaunch");
+  const launchTriggers = document.querySelectorAll("[data-speeder-launch]");
+  if (speederOverlay && launchTriggers.length && !reduce) {
+    let launching = false;
+    let launchTimer = 0;
+
+    const finishLaunch = (href) => {
+      speederOverlay.classList.remove("is-active");
+      speederOverlay.setAttribute("aria-hidden", "true");
+      launching = false;
+      if (href && href.startsWith("#")) {
+        const dest = document.querySelector(href);
+        if (dest) {
+          dest.scrollIntoView({ behavior: "smooth", block: "start" });
+          const firstField = dest.querySelector("input, select");
+          if (firstField) {
+            setTimeout(() => firstField.focus({ preventScroll: true }), 450);
+          }
+          return;
+        }
+      }
+      if (href) window.location.href = href;
+    };
+
+    launchTriggers.forEach((trigger) => {
+      trigger.addEventListener("click", (e) => {
+        if (launching) {
+          e.preventDefault();
+          return;
+        }
+        e.preventDefault();
+        launching = true;
+        const href = trigger.getAttribute("href") || "#audit";
+        speederOverlay.classList.add("is-active");
+        speederOverlay.setAttribute("aria-hidden", "false");
+        clearTimeout(launchTimer);
+        launchTimer = setTimeout(() => finishLaunch(href), 920);
+      });
+    });
+
+    speederOverlay.addEventListener("click", () => {
+      if (!launching) return;
+      clearTimeout(launchTimer);
+      finishLaunch("#audit");
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && launching) {
+        clearTimeout(launchTimer);
+        finishLaunch("#audit");
+      }
+    });
+  }
 })();
