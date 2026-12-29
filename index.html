@@ -30,7 +30,7 @@
       href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Outfit:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/style.css?v=20261229b" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Hoberg Digital Agency" />
     <meta property="og:title" content="Hoberg Digital Agency | Marketing That Turns Attention Into Revenue" />
@@ -221,9 +221,13 @@
         <video autoplay muted loop playsinline preload="auto" poster="/images/lagos-lagoon-poster.jpg" aria-hidden="true">
           <source src="/videos/lagoon-hero.mp4" type="video/mp4" />
         </video>
+        <canvas id="heroRays" class="particle-rays" aria-hidden="true"></canvas>
         <div class="hero-wash" aria-hidden="true"></div>
         <div class="wrap hero-copy">
-          <p class="kicker sr sr-track">Lagos · Nigeria</p>
+          <div class="hero-meta sr sr-track">
+            <p class="kicker">Lagos · Nigeria</p>
+            <span class="hero-badge"><span class="hero-dot" aria-hidden="true"></span>WE BUILD. WE GROW. YOU WIN.</span>
+          </div>
           <div class="sr sr-clip">
             <h1 data-clip="Marketing That Turns Attention Into Revenue.">
               Marketing That Turns Attention Into Revenue.
@@ -231,14 +235,17 @@
             <span class="rule" aria-hidden="true"></span>
           </div>
           <p class="hero-lead sr sr-rise">
-            Paid ads, SEO, content, and high-converting websites for Nigerian businesses.
+            Paid ads, SEO, AI search visibility, content, and high-converting websites for Nigerian businesses.
           </p>
           <div class="hero-actions sr sr-rise">
             <a class="btn btn-accent" href="#audit">Get Free 48-Hr Audit</a>
             <a class="btn btn-ghost" href="#services">Marketing &amp; Services</a>
             <a class="btn btn-ghost" href="#work">See Maji</a>
           </div>
-          <p class="partners sr sr-rise">Google Partner · Meta Partner · Paystack Verified · Milestone Billing</p>
+          <div class="hero-foot sr sr-rise">
+            <p class="partners">Google Partner · Meta Partner · Paystack Verified · Milestone Billing</p>
+            <span class="hero-cue" aria-hidden="true">Move or click to bend light</span>
+          </div>
         </div>
       </section>
 
@@ -487,6 +494,7 @@
       aria-label="Message Hoberg Digital Agency on WhatsApp"
       >WhatsApp</a
     >
-    <script src="/js/main.js"></script>
+    <script defer src="/js/particle-rays.js?v=20261229b"></script>
+    <script src="/js/main.js?v=20261229b"></script>
   </body>
 </html>
