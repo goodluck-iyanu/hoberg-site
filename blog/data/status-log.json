@@ -1,7 +1,7 @@
 {
-  "lastBuildAt": "2027-01-02T15:35:45.517Z",
-  "totalArticles": 16,
-  "publishedCount": 16,
+  "lastBuildAt": "2027-01-02T15:36:06.816Z",
+  "totalArticles": 17,
+  "publishedCount": 17,
   "draftCount": 0,
   "scheduledCount": 0,
   "archivedCount": 0,
@@ -17,6 +17,30 @@
     "message": "IndexNow accepted 3 URL(s) (HTTP 200). Indexing is determined by participating search engines."
   },
   "articles": {
+    "maji-awards-recognising-outstanding-sellers": {
+      "slug": "maji-awards-recognising-outstanding-sellers",
+      "title": "Maji Awards: Could Maji Soon Recognise Its Outstanding Sellers?",
+      "contentType": "company-announcement",
+      "publicationStatus": "Complete",
+      "publicUrl": "https://hoberg.com.ng/blog/maji-awards-recognising-outstanding-sellers",
+      "publicUrlVerification": "Complete",
+      "sitemapInclusion": "Complete",
+      "feedUpdate": "Complete",
+      "metadataValidation": "Complete",
+      "metadataIssues": [],
+      "structuredDataValidation": "Complete",
+      "schemaType": "NewsArticle",
+      "schemaIssues": [],
+      "technicalCrawlability": "Complete",
+      "crawlIssues": [],
+      "searchEngineNotification": "Submitted",
+      "notificationDetail": "IndexNow accepted 3 URL(s) (HTTP 200). Indexing is determined by participating search engines.",
+      "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
+      "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
+      "notifiedHash": "b4a9dca988e0a218",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
+      "outstandingActions": []
+    },
     "introducing-maji-finds": {
       "slug": "introducing-maji-finds",
       "title": "Introducing Maji Finds: Discover Products Worth Finding on Maji",
@@ -38,7 +62,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "f5063f8ba2bd29ad",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "hoberg-digital-launches-sell-on-maji-campaign": {
@@ -62,7 +86,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "c27abde13db0ee0e",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "sell-on-maji-zero-commission-marketplace-campaign": {
@@ -86,7 +110,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "471e869788f36eb5",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "maji-create-online-store-nigeria": {
@@ -110,7 +134,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "aba7ca3c1623e2bd",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "goodluck-iyanu-ikehungu-web-developer-lagos-nigeri": {
@@ -134,7 +158,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "753948380c4d67cd",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "goodluck-iyanu-ikehungu-founder-hoberg-digital": {
@@ -158,7 +182,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "57097f2f418eb810",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "hoberg-next1-0": {
@@ -182,7 +206,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "a1932eb3f9c349c8",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "hoberg-digital-launches-official-newsroom": {
@@ -206,7 +230,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "ae4b09fc886316aa",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "nigeria-2026-ai-search-visibility-report": {
@@ -230,7 +254,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "2a373e9e95076719",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "tikdrop-and-hoberg-web-tools-release": {
@@ -254,7 +278,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "d04909ee5a2c898f",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "hoberg-digital-brand-and-ecosystem": {
@@ -278,7 +302,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "67d3adc178d2b7e9",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "best-website-design-company-nigeria": {
@@ -302,7 +326,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "6182fa46d1dd1676",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "website-design-company-lagos": {
@@ -326,7 +350,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "d572aa62bf1d45d9",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "website-design-cost-nigeria": {
@@ -350,7 +374,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "272d3ef60ecfbcdd",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "ecommerce-website-development": {
@@ -374,7 +398,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "0f62f97bae08140d",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     },
     "corporate-website-design": {
@@ -398,29 +422,7 @@
       "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "932ff898b221fb5e",
-      "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
-      "outstandingActions": []
-    },
-    "maji-awards-recognising-outstanding-sellers": {
-      "slug": "maji-awards-recognising-outstanding-sellers",
-      "title": "Maji Awards: Could Maji Soon Recognise Its Outstanding Sellers?",
-      "contentType": "company-announcement",
-      "publicationStatus": "Complete",
-      "publicUrl": "https://hoberg.com.ng/blog/maji-awards-recognising-outstanding-sellers",
-      "publicUrlVerification": "Complete",
-      "sitemapInclusion": "Complete",
-      "feedUpdate": "Complete",
-      "metadataValidation": "Complete",
-      "metadataIssues": [],
-      "structuredDataValidation": "Complete",
-      "schemaType": "NewsArticle",
-      "schemaIssues": [],
-      "technicalCrawlability": "Complete",
-      "crawlIssues": [],
-      "searchEngineNotification": "Submitted (Via GitHub Actions IndexNow)",
-      "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
-      "bingIndexingStatus": "Submitted (IndexNow Queued on Deploy)",
-      "lastVerifiedAt": "2027-01-02T15:35:45.517Z",
+      "lastVerifiedAt": "2027-01-02T15:36:06.816Z",
       "outstandingActions": []
     }
   }
