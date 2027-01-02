@@ -1,5 +1,5 @@
 {
-  "lastBuildAt": "2027-01-02T13:00:01.042Z",
+  "lastBuildAt": "2027-01-02T15:35:45.517Z",
   "totalArticles": 16,
   "publishedCount": 16,
   "draftCount": 0,
@@ -399,6 +399,28 @@
       "bingIndexingStatus": "Submitted (IndexNow Accepted — Awaiting Crawl)",
       "notifiedHash": "932ff898b221fb5e",
       "lastVerifiedAt": "2027-01-02T13:00:01.042Z",
+      "outstandingActions": []
+    },
+    "maji-awards-recognising-outstanding-sellers": {
+      "slug": "maji-awards-recognising-outstanding-sellers",
+      "title": "Maji Awards: Could Maji Soon Recognise Its Outstanding Sellers?",
+      "contentType": "company-announcement",
+      "publicationStatus": "Complete",
+      "publicUrl": "https://hoberg.com.ng/blog/maji-awards-recognising-outstanding-sellers",
+      "publicUrlVerification": "Complete",
+      "sitemapInclusion": "Complete",
+      "feedUpdate": "Complete",
+      "metadataValidation": "Complete",
+      "metadataIssues": [],
+      "structuredDataValidation": "Complete",
+      "schemaType": "NewsArticle",
+      "schemaIssues": [],
+      "technicalCrawlability": "Complete",
+      "crawlIssues": [],
+      "searchEngineNotification": "Submitted (Via GitHub Actions IndexNow)",
+      "googleIndexingStatus": "Not connected (Verify in Google Search Console)",
+      "bingIndexingStatus": "Submitted (IndexNow Queued on Deploy)",
+      "lastVerifiedAt": "2027-01-02T15:35:45.517Z",
       "outstandingActions": []
     }
   }
