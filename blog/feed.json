@@ -13,6 +13,26 @@
   ],
   "items": [
     {
+      "id": "https://hoberg.com.ng/blog/introducing-maji-finds",
+      "url": "https://hoberg.com.ng/blog/introducing-maji-finds",
+      "title": "Introducing Maji Finds: Discover Products Worth Finding on Maji",
+      "summary": "Maji Finds is a product discovery initiative designed to help shoppers discover interesting products, explore stores and find attractive deals from sellers on Maji.",
+      "image": "https://hoberg.com.ng/blog/uploads/1798878995676-introducing-maji-finds-discover-products-worth-finding-on-maji.png",
+      "date_published": "2027-01-02T08:32:00.000Z",
+      "date_modified": "2027-01-02T08:39:20.474Z",
+      "authors": [
+        {
+          "name": "Hoberg Digital Agency",
+          "url": "https://hoberg.com.ng/"
+        }
+      ],
+      "tags": [
+        "Hoberg Digital Agency",
+        "Digital Marketing",
+        "Lagos"
+      ]
+    },
+    {
       "id": "https://hoberg.com.ng/blog/hoberg-digital-launches-sell-on-maji-campaign",
       "url": "https://hoberg.com.ng/blog/hoberg-digital-launches-sell-on-maji-campaign",
       "title": "Hoberg Digital Launches #SellOnMaji Campaign to Help Nigerian Merchants Take Their Businesses Further",

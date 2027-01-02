@@ -5,11 +5,23 @@
   <link href="https://hoberg.com.ng/blog/atom.xml" rel="self" type="application/atom+xml" />
   <link href="https://hoberg.com.ng/blog" rel="alternate" type="text/html" />
   <id>https://hoberg.com.ng/blog/</id>
-  <updated>2026-11-02T01:11:31.651Z</updated>
+  <updated>2027-01-02T08:39:20.474Z</updated>
   <author>
     <name>Hoberg Digital Agency</name>
     <uri>https://hoberg.com.ng/</uri>
   </author>
+  <entry>
+    <title>Introducing Maji Finds: Discover Products Worth Finding on Maji</title>
+    <link href="https://hoberg.com.ng/blog/introducing-maji-finds" rel="alternate" type="text/html" />
+    <id>https://hoberg.com.ng/blog/introducing-maji-finds</id>
+    <published>2027-01-02T08:32:00.000Z</published>
+    <updated>2027-01-02T08:39:20.474Z</updated>
+    <author>
+      <name>Hoberg Digital Agency</name>
+    </author>
+    <category term="Digital Products &amp; Tools" />
+    <summary>Maji Finds is a product discovery initiative designed to help shoppers discover interesting products, explore stores and find attractive deals from sellers on Maji.</summary>
+  </entry>
   <entry>
     <title>Hoberg Digital Launches #SellOnMaji Campaign to Help Nigerian Merchants Take Their Businesses Further</title>
     <link href="https://hoberg.com.ng/blog/hoberg-digital-launches-sell-on-maji-campaign" rel="alternate" type="text/html" />
