@@ -5,17 +5,17 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://hoberg.com.ng/blog</loc>
-    <lastmod>2027-01-02T15:35:45.494Z</lastmod>
+    <lastmod>2027-01-02T15:37:14.478Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://hoberg.com.ng/blog/maji-awards-recognising-outstanding-sellers</loc>
-    <lastmod>2027-01-02T15:35:45.494Z</lastmod>
+    <lastmod>2027-01-02T15:37:14.478Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://hoberg.com.ng/blog/assets/hoberg-brand-logo.png</image:loc>
+      <image:loc>https://hoberg.com.ng/blog/uploads/1798904200916-maji-awards-could-maji-soon-recognise-its-outstanding-sellers.png</image:loc>
       <image:title>Maji Awards: Could Maji Soon Recognise Its Outstanding Sellers?</image:title>
       <image:caption>An early visual concept for the proposed Maji Awards.</image:caption>
     </image:image>
